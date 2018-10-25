@@ -2,9 +2,9 @@
 
 BioPatRec is a platform for advanced prosthesis development created and maintained by Ortiz-Catalan. This project adds LSTM networks to the software classification module.
 
-Reference article for this platform: [Ortiz-Catalan, M., Brånemark, R., and Håkansson, B., “BioPatRec: A modular research platform for the control of artiﬁcial limbs based on pattern recognition algorithms”, Source Code for Biology and Medicine, 2013, 8:11](https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-8-11)
+Reference article for this platform: [Ortiz-Catalan, M., Brånemark, R., and Håkansson, B., “BioPatRec: A modular research platform for the control of artiﬁcial limbs based on pattern recognition algorithms”, Source Code for Biology and Medicine, 2013, 8:11](https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-8-11).
 
-[For a thorough understanding of the platform check the vendor's website](https://github.com/biopatrec/biopatrec/wiki)
+[For a thorough understanding of the platform check the vendor's website](https://github.com/biopatrec/biopatrec/wiki).
 
 # LSTM
 
@@ -12,7 +12,7 @@ LSTM networks are a type of artificial neural network capable of working with a 
 
 # License
 
-The software has the same original BioPatRec license, feel free to distribute and modify
+The software has the same original BioPatRec license, feel free to distribute and modify.
 
 # Operation
 
